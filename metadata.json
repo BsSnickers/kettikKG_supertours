@@ -1,0 +1,5 @@
+{
+  "name": "Remix Form Sniper",
+  "description": "A tool to automatically send multiple Google Form responses at a precisely scheduled time.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Roboto Mono', monospace;
+  --font-serif: 'Georgia', serif;
+}
+
+:root {
+  --bg: #E4E3E0;
+  --ink: #141414;
+  --line: #141414;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.data-row {
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.data-row:hover:not(.header) {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.col-header {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 11px;
+  opacity: 0.6;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.data-value {
+  font-family: var(--font-mono);
+  letter-spacing: -0.02em;
+}
+
+.btn-brutal {
+  border: 1px solid var(--ink);
+  padding: 0.5rem 1rem;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+}
+
+.btn-brutal:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.btn-brutal:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.input-brutal {
+  background: transparent;
+  border-bottom: 1px solid var(--ink);
+  padding: 0.25rem 0;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  outline: none;
+}
+
+.input-brutal:focus {
+  border-bottom-width: 2px;
+}
+
